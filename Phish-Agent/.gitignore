@@ -1,0 +1,15 @@
+# Environment files
+.env
+.env.*
+
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# Conda environments
+conda-env/
+envs/
+
+# Python environment configuration
+.python-version
